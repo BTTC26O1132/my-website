@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<intellectualProperty>
+    <item>
+        <name>Copyright</name>
+        <purpose>Protects original creative works</purpose>
+    </item>
+
+    <item>
+        <name>Patent</name>
+        <purpose>Protects eligible inventions</purpose>
+    </item>
+
+    <item>
+        <name>Trademark</name>
+        <purpose>Protects brand names and logos</purpose>
+    </item>
+
+    <item>
+        <name>Industrial Design</name>
+        <purpose>Protects product appearance</purpose>
+    </item>
+
+    <item>
+        <name>Trade Secret</name>
+        <purpose>Protects confidential information</purpose>
+    </item>
+</intellectualProperty>

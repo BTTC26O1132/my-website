@@ -1,0 +1,361 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #17365d;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+header {
+    background: #17365d;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+nav {
+    background: #24558a;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+main {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+}
+
+section {
+    margin-bottom: 25px;
+}
+
+.hero {
+    background: #e2efff;
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #17365d;
+    margin-bottom: 15px;
+}
+
+p, li {
+    margin-bottom: 10px;
+}
+
+ul, ol {
+    padding-left: 30px;
+}
+
+.btn, button {
+    background: #24558a;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    margin: 8px 0;
+}
+
+button:hover, .btn:hover {
+    background: #17365d;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td, th {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #dceaff;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 500px;
+}
+
+input, textarea, select {
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+footer {
+    background: #17365d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Improved Header */
+header {
+    background: #17365d;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Improved Content Spacing */
+main {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+}
+
+main h2 {
+    margin-bottom: 20px;
+}
+
+main ul li {
+    margin-bottom: 15px;
+}
+
+/* Fix page alignment */
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+main {
+    width: 100%;
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+main ul {
+    padding-left: 30px;
+}
+
+main h2 {
+    margin-bottom: 20px;
+}
+
+/* Table Design */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+}
+
+th {
+    background: #17365d;
+    color: white;
+    padding: 14px;
+}
+
+td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #eaf2fc;
+}
+
+/* Contact Page */
+
+.contact-box, .quiz-box {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 25px;
+    background: #eaf2fc;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.contact-box h2, .quiz-box h2 {
+    color: #17365d;
+    text-align: center;
+}
+
+.contact-box label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.contact-box input,
+.contact-box select,
+.contact-box textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+.contact-box button,
+.quiz-box button {
+    background: #245789;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+.contact-box button:hover,
+.quiz-box button:hover {
+    background: #17365d;
+}
+
+#formMessage, #quizResult {
+    font-weight: bold;
+    margin-top: 15px;
+    text-align: center;
+    color: #17365d;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+    main {
+        width: 95%;
+        padding: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}
+
+/* IPR Image Gallery */
+
+.ipr-gallery {
+    padding: 30px 15px;
+    text-align: center;
+}
+
+.ipr-gallery h2 {
+    color: #17365d;
+    margin-bottom: 25px;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.ipr-card {
+    width: 220px;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.ipr-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.ipr-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  background-color: #ffffff;
+  border-radius: 8px;
+}
+
+.ipr-card:hover img {
+    transform: scale(1.08);
+}
+
+.ipr-card h3 {
+    color: #245789;
+    padding: 5px;
+}
+
+.ipr-card p {
+    padding: 0 12px 15px;
+    font-size: 14px;
+}
+
+/* Smooth page appearance */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Attractive buttons */
+
+button {
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.04);
+}

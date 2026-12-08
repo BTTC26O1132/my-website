@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>IPR Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>IPR Registration</h1></header>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About IPR</a>
+<a href="types.html">Types</a>
+<a href="registration.html">Registration</a>
+<a href="contact.html">Contact & Quiz</a>
+</nav>
+<main>
+<h2>How to Register Intellectual Property?</h2>
+<ol>
+<li>Identify your creation.</li>
+<li>Choose the correct type of IPR.</li>
+<li>Prepare required documents.</li>
+<li>Apply through the relevant authority.</li>
+<li>Follow the examination process.</li>
+</ol>
+
+<h2>Registration Enquiry Form</h2>
+<form id="registrationForm">
+<label>Name:</label>
+<input type="text" id="regName" required>
+
+<label>Email:</label>
+<input type="email" id="regEmail" required>
+
+<label>IPR Type:</label>
+<select id="iprType" required>
+<option value="">Select Type</option>
+<option>Copyright</option>
+<option>Patent</option>
+<option>Trademark</option>
+<option>Design</option>
+</select>
+
+<button type="submit">Submit</button>
+</form>
+<p id="regMessage"></p>
+</main>
+<footer>© 2026 IPR Awareness</footer>
+<script src="script.js"></script>
+</body>
+</html>

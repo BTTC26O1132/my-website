@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - IPR Awareness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>IPR Awareness</h1>
+    <p>Protecting Ideas, Creativity and Innovation</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About IPR</a>
+    <a href="types.html">Types</a>
+    <a href="registration.html">Registration</a>
+    <a href="contact.html">Contact & Quiz</a>
+</nav>
+
+<main>
+    <section class="contact-box">
+        <h2>Contact Us</h2>
+        <p>Have questions about Intellectual Property Rights?
+        Send us your message.</p>
+
+        <form id="contactForm">
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name"
+            placeholder="Enter your name" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email"
+            placeholder="Enter your email" required>
+
+            <label for="subject">Subject:</label>
+            <select id="subject" required>
+                <option value="">Select a topic</option>
+                <option>Copyright</option>
+                <option>Patent</option>
+                <option>Trademark</option>
+                <option>Other</option>
+            </select>
+
+            <label for="message">Your Message:</label>
+            <textarea id="message" rows="5"
+            placeholder="Write your message" required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+        <p id="formMessage"></p>
+    </section>
+
+<section class="quiz-box">
+
+    <h2>Test Your IPR Knowledge</h2>
+
+    <p id="questionNumber">Question 1 of 5</p>
+
+    <h3 id="question"></h3>
+
+    <div id="options"></div>
+
+    <p id="quizResult"></p>
+
+    <p id="score"></p>
+
+    <button type="button" id="nextButton"
+    onclick="nextQuestion()" style="display:none;">
+        Next Question
+    </button>
+
+    <button type="button" id="restartButton"
+    onclick="restartQuiz()" style="display:none;">
+        Restart Quiz
+    </button>
+
+</section>
+
+    
+
+</main>
+
+<footer>
+    <p>&copy; 2026 IPR Awareness Website</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
